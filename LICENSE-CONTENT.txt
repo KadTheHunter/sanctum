@@ -1,0 +1,14 @@
+Sanctum Wiki Content License
+
+Copyright (c) 2025-2026 Kadalyst. All rights reserved.
+
+The wiki content (the lore, pages, and images in content/ and locations/)
+is my own work. You are welcome to:
+
+- Share it with credit and a link back to the wiki
+- Make fan art of the characters and world, including paid commissions
+
+Anything else requires my permission. Ask me on Discord @kaddicus, or open an issue on this GitHub repository.
+
+The Quartz code, configuration, and all other files in this repository
+remain under the MIT License (see LICENSE.txt).

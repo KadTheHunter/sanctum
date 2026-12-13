@@ -97,12 +97,6 @@
       "commit": "15512a9b3130bba46a4546a34e69d33a7cc300c3",
       "installedAt": "2026-12-13T16:23:24.609Z"
     },
-    "explorer": {
-      "source": "github:quartz-community/explorer",
-      "resolved": "https://github.com/quartz-community/explorer.git",
-      "commit": "418e141597ca8eca898b9c9959654f40b4796183",
-      "installedAt": "2026-12-13T16:23:24.685Z"
-    },
     "favicon": {
       "source": "github:quartz-community/favicon",
       "resolved": "https://github.com/quartz-community/favicon.git",

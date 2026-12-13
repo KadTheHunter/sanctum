@@ -81,3 +81,9 @@ jobs:
           version: ${{ env.PACKAGE_VERSION }}
           git_commit_sha: ${{ github.sha }}
           git_tag_prefix: "v"
+      - name: Check for a changeset
+        if: ${{ github.event_name == 'pull_request' && matrix.os == 'ubuntu-latest' }}
+        # Non-blocking: docs-only or internal changes don't need one.
+        run: |
+          npx changeset status --since=origin/v5 >/dev/null 2>&1 \
+            || echo "::warning::No changeset in this PR. If it changes how Quartz behaves, run 'npx changeset' (see .changeset/README.md)."
